@@ -1,0 +1,20 @@
+<div class="container">
+
+    <h1>AI Business Intelligence Studio</h1>
+
+    <input
+        type="file"
+        (change)="onFileSelected($event)"
+        accept=".csv,.xlsx,.xls">
+
+    <br><br>
+
+    <button (click)="uploadFile()">
+        Upload Dataset
+    </button>
+
+    <hr>
+
+    <pre>{{ response | json }}</pre>
+
+</div>
